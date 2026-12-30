@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #050805;
+  color: #FFFFFF;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom Cyber/Futuristic Grid Background */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(57, 255, 20, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 255, 20, 0.04) 1px, transparent 1px);
+}
+
+.bg-dots-pattern {
+  background-image: radial-gradient(rgba(57, 255, 20, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(17, 26, 18, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(57, 255, 20, 0.15);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(22, 35, 24, 0.85);
+  border-color: rgba(57, 255, 20, 0.35);
+  box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.8), 0 0 20px -2px rgba(57, 255, 20, 0.2);
+}
+
+.neon-border-glow {
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.25);
+}
+
+.neon-text-glow {
+  text-shadow: 0 0 10px rgba(57, 255, 20, 0.6);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050805;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(57, 255, 20, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(57, 255, 20, 0.5);
+}
+
+/* Animated Neon Gradient Border */
+@keyframes borderGlowPulse {
+  0%, 100% {
+    border-color: rgba(57, 255, 20, 0.2);
+  }
+  50% {
+    border-color: rgba(57, 255, 20, 0.5);
+  }
+}
+
+.animate-glow-border {
+  animation: borderGlowPulse 3s ease-in-out infinite;
+}
